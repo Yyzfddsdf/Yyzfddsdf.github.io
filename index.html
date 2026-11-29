@@ -20,6 +20,7 @@
 </style>
 <link rel="stylesheet" href="island-life.css?v=7243399">
 <link rel="stylesheet" href="idea-worlds.css?v=7243399">
+<link rel="stylesheet" href="transit-map.css?v=1">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -30,7 +31,21 @@
 <div class="world-controls"><button id="theme" class="world-control" aria-label="Switch to daylight" title="Switch to daylight" aria-pressed="false"><svg id="sun-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 1v3m0 12v3M1 10h3m12 0h3M4 4l2 2m8 8 2 2M4 16l2-2M14 6l2-2"/><rect x="7" y="7" width="6" height="6"/></svg></button><button id="motion" class="world-control" aria-label="Pause animation" title="Pause animation" aria-pressed="false"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path id="motion-path" d="M5 4h3v12H5zm7 0h3v12h-3z"/></svg></button><button id="reset-view" class="world-control" aria-label="Reset island view" title="Reset island view"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 8a6 6 0 1 1 0 5M4 3v5h5"/></svg></button></div><div class="hero-bottom"><a class="scroll-hint" href="#about" data-i18n="scrollHint">Scroll to discover</a><span class="coordinates"><span>X <b>120.15</b></span><span>Y <b>30.27</b></span><span>BIOME <b>HANGZHOU</b></span></span></div></section>
 <div class="divider"></div>
 <section class="about" id="about" aria-labelledby="about-heading"><h2 class="section-label" id="about-heading"><span class="section-number">01</span><span data-i18n="aboutLabel">About me</span></h2><p data-i18n="about">I am an undergraduate student at Hangzhou Dianzi University, majoring in Network Engineering. My research interests include embodied AI, multimodal large language models, and AI safety. My technical experience includes NSA sparse attention optimization on MetaX C500 using TileLang.</p></section>
-<section class="focus" id="interests" aria-labelledby="interests-heading"><div class="section-heading"><div><div class="section-label"><span class="section-number">02</span><span data-i18n="focusLabel">Research interests</span></div><h2 id="interests-heading" data-i18n="focusHeading">Ideas worth exploring.</h2></div><p class="section-aside" data-i18n="focusAside">Perception, intelligence, and trust.</p></div><div class="interests">
+<section class="focus" id="interests" aria-labelledby="interests-heading"><div class="section-heading"><div><div class="section-label"><span class="section-number">02</span><span data-i18n="focusLabel">Research interests</span></div><h2 id="interests-heading" data-i18n="focusHeading">Ideas worth exploring.</h2></div><p class="section-aside" data-i18n="focusAside">Perception, intelligence, and trust.</p></div><section class="transit" id="transit" aria-labelledby="transit-title">
+  <div class="transit-map"><canvas id="transit-canvas" aria-hidden="true"></canvas><div class="transit-overlay" aria-hidden="true"><span>FIG. A / SKY TRANSIT</span><span id="transit-hint">DRAG TO ROTATE · SELECT A BEACON</span></div></div>
+  <div class="transit-panel">
+    <span class="transit-kicker" id="transit-kicker">SKY TRANSIT / 01</span>
+    <h3 id="transit-title">A skyrail between worlds.</h3>
+    <p id="transit-description">Pick a station and follow the tram between three islands.</p>
+    <div class="transit-stops" role="group" aria-label="Sky transit stations">
+      <button class="transit-stop" data-stop="0" aria-pressed="true" type="button"><i>01</i><span>Robot Workshop</span><b aria-hidden="true">◆</b></button>
+      <button class="transit-stop" data-stop="1" aria-pressed="false" type="button"><i>02</i><span>Signal Observatory</span><b aria-hidden="true">◆</b></button>
+      <button class="transit-stop" data-stop="2" aria-pressed="false" type="button"><i>03</i><span>Safety Checkpoint</span><b aria-hidden="true">◆</b></button>
+    </div>
+    <a class="transit-enter" href="explore.html?world=embodied"><span>ENTER WORLD 01</span><span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<div class="interests">
 <article class="interest"><div class="interest-top"><canvas class="item-icon" id="icon-robot" width="20" height="20" aria-hidden="true"></canvas><span class="interest-index">ITEM 01</span></div><h3 data-i18n="embodiedTitle">Embodied AI</h3><p data-i18n="embodiedText">Intelligent agents that connect perception and action in the physical world.</p></article>
 <article class="interest"><div class="interest-top"><canvas class="item-icon" id="icon-gem" width="20" height="20" aria-hidden="true"></canvas><span class="interest-index">ITEM 02</span></div><h3 data-i18n="multimodalTitle">Multimodal LLMs</h3><p data-i18n="multimodalText">Models that bring language together with visual and other forms of information.</p></article>
 <article class="interest"><div class="interest-top"><canvas class="item-icon" id="icon-shield" width="20" height="20" aria-hidden="true"></canvas><span class="interest-index">ITEM 03</span></div><h3 data-i18n="safetyTitle">AI Safety</h3><p data-i18n="safetyText">Understanding risks and improving the reliability and safety of AI systems.</p></article>
@@ -43,4 +58,5 @@
 <script src="world.js?v=7243399"></script>
 <script src="profile.js?v=7243399"></script>
 <script src="idea-worlds.js?v=7243399"></script>
+<script src="transit-map.js?v=1" defer></script>
 </body></html>
