@@ -22,3 +22,5 @@
 .transit-enter:hover{text-decoration:underline}.transit-enter:focus-visible,.transit-stop:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
 .transit-static .transit-map{background-image:radial-gradient(circle at 38% 35%,#84ca8638,transparent 22%),radial-gradient(circle at 69% 53%,#75dce33a,transparent 23%),radial-gradient(circle at 40% 72%,#ffc48335,transparent 24%);}
 @media(max-width:760px){.transit{grid-template-columns:1fr}.transit-map{min-height:clamp(228px,66vw,365px)}.transit-panel{border-left:0;border-top:1px solid var(--line-atlas);padding:17px 15px 12px}.transit-panel p{min-height:0}.transit-overlay{font-size:8px;inset:14px 14px 11px}}
+.transit-secret{color:var(--muted-atlas);font:11px/1.45 var(--sans);padding:8px 0 2px;margin-top:4px;border-top:1px solid var(--line-atlas);width:fit-content}
+.transit-secret:hover,.transit-secret:focus-visible{color:var(--mark);text-decoration:underline}

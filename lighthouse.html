@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111b2b"><meta name="description" content="A small isometric mirror puzzle in Yizhe Yang’s voxel world.">
+<title>Moonlight Lighthouse · Yizhe Yang</title>
+<link rel="stylesheet" href="lighthouse.css?v=1">
+<script src="lighthouse.js?v=1" defer></script>
+</head>
+<body>
+<main class="lamp-layout">
+  <div class="lamp-top"><a href="./#transit" id="back">← Back to the skyrail</a><button id="lang" type="button" aria-label="切换为中文">中文</button></div>
+  <header class="lamp-intro"><span id="label">AFTER HOURS / FIELD PUZZLE 01</span><h1 id="title">Moonlight Lighthouse</h1><p id="instructions">The skyrail has lost its beacon. Turn the mirrors and guide the beam from the little generator to the lighthouse.</p></header>
+  <section class="lamp-game" aria-labelledby="puzzle">
+    <div class="lamp-scene">
+      <div class="lamp-moon" aria-hidden="true"></div>
+      <div class="lamp-board-wrap"><div id="board" class="lamp-board" role="group" aria-label="Mirror puzzle board"></div></div>
+      <div class="lamp-compass" aria-hidden="true">06 × 06</div>
+    </div>
+    <aside class="lamp-controls"><div class="lamp-route" id="route">ROUTE 01 / 02</div><h2 id="puzzle">The first signal</h2><p id="note">Select a mirror to turn it. The beam updates immediately.</p>
+      <p id="report" role="status" aria-live="polite"></p>
+      <div class="lamp-actions"><button type="button" id="reset">Reset mirrors</button><button type="button" id="next" disabled>Next route →</button></div>
+    </aside>
+  </section>
+  <footer id="legend">◆ Generator &nbsp; ◇ Lighthouse &nbsp; ╱/╲ Rotating mirrors</footer>
+</main></body></html>
