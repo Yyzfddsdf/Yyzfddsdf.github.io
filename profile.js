@@ -22,6 +22,7 @@
         document.title=current==='zh'?'杨艺哲 · Yizhe Yang':'Yizhe Yang · 杨艺哲';window.dispatchEvent(new Event('languagechange'));
         clearTimeout(timer);status.textContent='';
       });
+      if(new URLSearchParams(location.search).get('lang')==='zh') languageButton.click();
       document.getElementById('copy-email').addEventListener('click',async function(){
         var success=false;
         var input=document.createElement('textarea');input.value='2915176064@qq.com';input.style.position='fixed';input.style.left='-9999px';input.setAttribute('aria-hidden','true');document.body.appendChild(input);input.select();

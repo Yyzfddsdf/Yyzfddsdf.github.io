@@ -32,7 +32,9 @@ function sync() {
   enter.href = 'explore.html?world=' + keys[selected] + '&lang=' + (zh?'zh':'en');
   enter.firstElementChild.textContent = (zh?'进入世界 ':'ENTER WORLD ') + number(selected);
   enter.setAttribute('aria-label', (zh?'进入':'Enter ') + names[selected][zh]);
-  const secret=root.querySelector('.transit-secret');
+  const secret=root.querySelector('.transit-secret:not(.transit-ruins)');
+  const ruins=root.querySelector('.transit-ruins');
+  if(ruins){ruins.href='scanner.html?lang='+(zh?'zh':'en');ruins.querySelector('span').textContent=zh?'扫描遗迹 ↗':'Scanner Ruins ↗';}
   if(secret){secret.href='lighthouse.html?lang='+(zh?'zh':'en');secret.textContent=zh?'✧ 夜间支线：月光灯塔 ↗':'✧ After hours: Moonlight Lighthouse ↗';}
 }
 function select(i) {

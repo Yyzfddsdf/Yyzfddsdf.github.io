@@ -24,3 +24,5 @@
 @media(max-width:760px){.transit{grid-template-columns:1fr}.transit-map{min-height:clamp(228px,66vw,365px)}.transit-panel{border-left:0;border-top:1px solid var(--line-atlas);padding:17px 15px 12px}.transit-panel p{min-height:0}.transit-overlay{font-size:8px;inset:14px 14px 11px}}
 .transit-secret{color:var(--muted-atlas);font:11px/1.45 var(--sans);padding:8px 0 2px;margin-top:4px;border-top:1px solid var(--line-atlas);width:fit-content}
 .transit-secret:hover,.transit-secret:focus-visible{color:var(--mark);text-decoration:underline}
+.transit-ruins{display:flex;align-items:center;gap:9px;width:100%;min-height:46px;color:var(--text-atlas);font-weight:650}
+.transit-ruins img{object-fit:cover;border:1px solid var(--line-atlas);image-rendering:auto}

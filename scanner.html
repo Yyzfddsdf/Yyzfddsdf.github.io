@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#121921">
+<meta name="description" content="A playable voxel ruin. Scan three angles, compare the evidence and reconstruct a missing relic.">
+<title>Scanner Ruins · Sky Transit</title>
+<link rel="stylesheet" href="scanner.css?v=1">
+<script src="scanner.js?v=1" defer></script>
+</head>
+<body>
+<main class="sheet">
+<header class="mast"><a id="back" href="./?lang=en#transit">← Sky Transit</a><span class="mast-code">FIELD GUIDE / 02</span><button type="button" id="lang" aria-label="简体中文">中文</button></header>
+<div class="intro"><p class="tag" data-copy="sector">SIDE ROUTE / LOST SIGNAL</p><h1 data-copy="title">Scanner Ruins</h1><p data-copy="intro">An old survey station found a buried relic. Its shape is lost, but the scanners still work. Catch its shadow from three angles and bring it back.</p></div>
+<noscript>This puzzle requires JavaScript. / 此谜题需要启用 JavaScript。</noscript>
+<div class="console">
+<section class="stage" aria-labelledby="stage-title">
+  <div class="badge"><strong id="stage-title" data-copy="view">EXCAVATION SITE</strong><span id="readings">00 / 03</span></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="no-scene" hidden data-copy="fallback">The view is unavailable. The scan grids and puzzle still work.</div>
+  <div class="viewbar"><span data-copy="rotate">DRAG TO ORBIT</span><button id="left" type="button" aria-label="Rotate left">↶</button><button id="right" type="button" aria-label="Rotate right">↷</button></div>
+</section>
+<section class="controls" aria-labelledby="scan-title">
+  <div class="step"><span>01</span><h2 id="scan-title" data-copy="scans">Take a scan</h2></div>
+  <p class="help" data-copy="scanHelp">Each scanner shows a flat silhouette. Compare its lit squares against the fragments below.</p>
+  <div id="scans" class="scans"></div>
+  <p id="status" role="status" aria-live="polite"></p>
+</section>
+</div>
+<section class="fragments" aria-labelledby="rebuild-title">
+  <div class="step"><span>02</span><h2 id="rebuild-title" data-copy="rebuild">Choose a reconstruction</h2></div>
+  <p class="help" data-copy="choiceHelp">Switch angles to compare the same view. The three captured views are needed to restore the relic.</p>
+  <div class="choice-bar" id="views"></div>
+  <div class="choices" id="choices"></div>
+  <div class="actions"><button type="button" id="restore" disabled data-copy="restore">Restore relic ↗</button><button type="button" id="hint" data-copy="hint">Read field note</button><button type="button" id="reset" data-copy="reset">Reset</button></div>
+  <p id="field-note" role="status" aria-live="polite"></p>
+</section>
+<footer><span>SKY TRANSIT / FIELD STATION 02</span><span data-copy="footer">A playful sketch about reconstructing space from observations.</span></footer>
+</main>
+</body>
+</html>
