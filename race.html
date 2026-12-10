@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#151323"><meta name="description" content="A playable pixel-art night race on an island above the clouds."><title>Night Circuit · Sky Transit</title><link rel="icon" href="race-thumb.svg"><link rel="stylesheet" href="race.css?v=1"><script src="race.js?v=1" defer></script></head>
+<body><main class="sheet">
+<header class="mast"><a id="back" href="./?lang=en#transit">← Sky Transit</a><span>SKY TRANSIT / AFTER DARK</span><button id="lang" type="button">中文</button></header>
+<div class="intro"><div><p class="eyebrow" data-t="kicker">ARCADE / TIME ATTACK</p><h1 data-t="title">Night Circuit</h1><p class="synopsis" data-t="intro">One car, one lap above the clouds. Beat your own ghost.</p></div><div class="plate" aria-hidden="true"><span>RTE.</span><b>07</b><span>SKYLINE</span></div></div>
+<section class="board" role="group" aria-label="Arcade">
+<div class="telemetry"><div><span data-t="speed">SPEED</span><strong><b id="speed">000</b> <small>KM/H</small></strong></div><div><span data-t="lap">LAP TIME</span><strong id="time">0:00.000</strong></div><div><span data-t="best">PERSONAL BEST</span><strong id="best">–</strong></div><div class="progress"><span data-t="sector">SECTOR</span><strong id="sector">1 / 3</strong></div></div>
+<div class="screen"><canvas id="scene" width="512" height="288" aria-label="Pixel-art racing circuit"></canvas><svg id="minimap" viewBox="0 0 125 77" aria-hidden="true"><path id="outline"></path><path id="mapline"></path><circle id="mapdot" r="3.7"></circle></svg>
+<div class="overlay" id="overlay"><div class="dialog"><p id="notice" class="eyebrow" role="status">PIT LANE / 07</p><button type="button" id="start">Start lap <span aria-hidden="true">↗</span></button></div></div><div id="count" aria-hidden="true"></div></div>
+<div class="dash"><div class="touch"><button type="button" data-key="left" aria-label="Steer left">◀</button><button type="button" data-key="right" aria-label="Steer right">▶</button></div><span class="kbd" data-t="keys">WASD / ARROWS&nbsp; · &nbsp;P PAUSE</span><button id="pause" type="button" disabled data-t="pause">Pause</button><div class="touch pedals"><button type="button" data-key="brake" data-t="brake">Brake</button><button type="button" data-key="gas" data-t="gas">Gas</button></div></div>
+</section>
+<p class="tip" data-t="tip">Brake before the pink bends. Gravel slows you down. Your record and ghost stay on this device.</p>
+<noscript>Enable JavaScript to race. / 开启 JavaScript 后即可游玩。</noscript>
+</main></body></html>
