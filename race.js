@@ -22,7 +22,7 @@ const hills=rail.map((_,i)=>{const a=i/N*Math.PI*2;return 1.6*Math.sin(a*3+.6)+1
 const map='M'+rail.filter((_,i)=>i%4===0).map(p=>p.map(v=>v.toFixed(1)).join(',')).join('L')+'Z';$('mapline').setAttribute('d',map);$('outline').setAttribute('d',map);
 const format=t=>{const ms=Math.round(t*1000);return Math.floor(ms/60000)+':'+String(Math.floor(ms/1000)%60).padStart(2,'0')+'.'+String(ms%1000).padStart(3,'0');};
 const storeKey='yyz-night-circuit-07-v1';let saved=null;
-try{const obj=JSON.parse(localStorage.getItem(storeKey)||'null');if(obj&&Number.isFinite(obj.time)&&obj.time>0&&Array.isArray(obj.ghost)&&obj.ghost.length>=2&&obj.ghost.length<=2401&&obj.ghost.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)))saved=obj;}catch{}
+try{const obj=JSON.parse(localStorage.getItem(storeKey)||'null');if(obj&&Number.isFinite(obj.time)&&obj.time>0&&Array.isArray(obj.ghost)&&obj.ghost.length>=2&&obj.ghost.length<=2401&&obj.ghost.every((p,i,points)=>Array.isArray(p)&&p.length===(i===0||i===points.length-1?2:3)&&p.every(Number.isFinite)))saved=obj;}catch{}
 let state='pit',before='',countdown=0,time=0,place=0,speed=0,lane=0,steer=0,trace=[],lastTrace=-1,newRecord=false,previous=0,frameNow=0;
 const held=new Set(),pointer=new Map(),down=k=>held.has(k)||Array.from(pointer.values()).includes(k);
 function clear(){held.clear();pointer.clear();touch.forEach(el=>el.classList.remove('held'));}
