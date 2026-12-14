@@ -28,3 +28,5 @@
 .transit-ruins img{object-fit:cover;border:1px solid var(--line-atlas);image-rendering:auto}
 
 .transit-race{display:flex;align-items:center;gap:8px;color:#f2b89a}.transit-race img{width:44px;height:32px;object-fit:cover;image-rendering:pixelated;border:1px solid #624758}
+
+.transit-foundry{display:flex;align-items:center;gap:8px;color:#9ee8d5}.transit-foundry img{object-fit:cover;border:1px solid #426c69}
